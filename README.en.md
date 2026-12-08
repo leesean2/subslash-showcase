@@ -23,9 +23,12 @@ watch" — and once you've decided to cancel, helps you all the way through canc
 
 ### Intro video
 
-https://github.com/user-attachments/assets/6e244173-854f-43d9-acce-092ca0df39ce
-
-If the video doesn't play, [download it here (MP4, 7.5MB)](subslash-intro-qr.mp4).
+<p align="center">
+  <a href="https://github.com/leesean2/subslash-showcase/blob/main/subslash-intro.mp4">
+    <img src="docs/images/intro-video-thumb.jpg" alt="SubSlash intro video (3 min, Korean subtitles) — click to play" width="720">
+  </a>
+</p>
+<p align="center"><sub>Click to watch · <a href="subslash-intro.mp4">Download (MP4, 7.8MB)</a></sub></p>
 
 > Every screen in this README is a capture of the Android app taken with sample data (October 23, 2026).
 
