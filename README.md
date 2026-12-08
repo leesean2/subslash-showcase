@@ -23,12 +23,9 @@
 
 ### 소개 영상
 
-<p align="center">
-  <a href="https://github.com/leesean2/subslash-showcase/blob/main/subslash-intro.mp4">
-    <img src="docs/images/intro-video-thumb.jpg" alt="SubSlash 소개 영상 (3분, 자막 포함) — 눌러서 재생" width="720">
-  </a>
-</p>
-<p align="center"><sub>눌러서 보기 · <a href="subslash-intro.mp4">내려받기 (MP4, 7.8MB)</a></sub></p>
+https://github.com/user-attachments/assets/8a02c4d1-d1d5-4562-a0da-e963c9814e31
+
+영상이 보이지 않으면 [여기서 내려받아 보세요 (MP4, 7.8MB)](subslash-intro.mp4).
 
 > 이 저장소는 SubSlash를 소개하기 위한 곳으로, 소스 코드는 들어 있지 않습니다.
 >
