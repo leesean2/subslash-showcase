@@ -23,7 +23,9 @@
 
 ### 소개 영상
 
-[소개 영상 보기 (MP4, 7.5MB)](subslash-intro-qr.mp4)
+https://github.com/user-attachments/assets/6e244173-854f-43d9-acce-092ca0df39ce
+
+영상이 보이지 않으면 [여기서 내려받아 보세요 (MP4, 7.5MB)](subslash-intro-qr.mp4).
 
 > 이 저장소는 SubSlash를 소개하기 위한 곳으로, 소스 코드는 들어 있지 않습니다.
 >

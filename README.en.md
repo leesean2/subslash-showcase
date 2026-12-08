@@ -23,7 +23,9 @@ watch" — and once you've decided to cancel, helps you all the way through canc
 
 ### Intro video
 
-[Watch the intro video (MP4, 7.5MB)](subslash-intro-qr.mp4)
+https://github.com/user-attachments/assets/6e244173-854f-43d9-acce-092ca0df39ce
+
+If the video doesn't play, [download it here (MP4, 7.5MB)](subslash-intro-qr.mp4).
 
 > Every screen in this README is a capture of the Android app taken with sample data (October 23, 2026).
 
